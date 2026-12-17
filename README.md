@@ -1,4 +1,4 @@
-# İlan Takip Sistemi — Mimari & Mühendislik Notları (Portfolyo)
+# İlan Takip Sistemi • Mimari ve Mühendislik Kararları
 
 ![status](https://img.shields.io/badge/durum-production'da%20çalışıyor-brightgreen)
 ![tech](https://img.shields.io/badge/stack-Python%20%7C%20Playwright%20%7C%20SQLite%20%7C%20Docker%20%7C%20Ansible-blue)
